@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dlthanhtamhieu-ctrl.github.io/Hvac/sitemap.xml
