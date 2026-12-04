@@ -25,6 +25,17 @@ body { background-color:#fff; }
 a { text-decoration:none; color:inherit; transition:0.3s; }
 ul { list-style:none; }
 
+.top-bar { background:#004bb5; color:#fff; font-size:13px; padding:7px 20px; }
+.top-bar-inner { max-width:1200px; margin:auto; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; }
+.top-bar-left { display:flex; align-items:center; gap:16px; flex-wrap:wrap; }
+.top-bar-right { display:flex; align-items:center; gap:14px; }
+.top-bar a { color:#fff; font-weight:600; }
+.top-bar a:hover { color:var(--secondary); }
+.top-bar-map { background:rgba(255,255,255,0.15); padding:3px 10px; border-radius:4px; }
+.legal-box { margin-top:35px; background:#f8fafc; border:1px solid #dbeafe; border-left:5px solid var(--primary); border-radius:10px; padding:24px; }
+.legal-box h3 { color:var(--primary); margin-bottom:14px; font-size:1.25em; text-transform:uppercase; }
+.legal-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:12px 24px; font-size:15px; color:#333; }
+.legal-grid div { line-height:1.5; }
 header { background:#fff; box-shadow:0 2px 10px rgba(0,0,0,0.1); position:sticky; top:0; z-index:1000; }
 .navbar { display:flex; justify-content:space-between; align-items:center; max-width:1200px; margin:auto; padding:10px 20px; height:80px; position:relative; }
 .logo-wrap { display:flex; align-items:center; }
@@ -145,6 +156,7 @@ footer { background:#222; color:#fff; padding:50px 20px; border-top:5px solid va
 .contact-item i { font-size:20px; margin-bottom:5px; }
 
 @media (max-width:768px) {
+  .top-bar { display:none; }
   body { padding-bottom:70px; }
   .menu-toggle { display:block; }
   .nav-links { display:none; position:absolute; top:80px; left:0; width:100%; background:white; flex-direction:column; align-items:flex-start; box-shadow:0 5px 10px rgba(0,0,0,0.1); padding:0; }
@@ -171,6 +183,18 @@ footer { background:#222; color:#fff; padding:50px 20px; border-top:5px solid va
 <!-- End Google Tag Manager (noscript) -->
 
 <header>
+<div class="top-bar">
+  <div class="top-bar-inner">
+    <div class="top-bar-left">
+      <span><i class="fas fa-map-marker-alt"></i> 1423/19/19, KP 35, P. Long Bình, Biên Hòa, Đồng Nai</span>
+      <span><i class="fas fa-envelope"></i> DLthanhtamhieu@gmail.com</span>
+    </div>
+    <div class="top-bar-right">
+      <a href="https://www.google.com/maps/dir/?api=1&amp;destination=1423%2F19%2F19%2C%20KP%2035%2C%20Long%20B%C3%ACnh%2C%20Bi%C3%AAn%20H%C3%B2a%2C%20%C4%90%E1%BB%93ng%20Nai" target="_blank" rel="noopener" class="top-bar-map"><i class="fas fa-directions"></i> Chỉ đường</a>
+      <a href="tel:0364574555"><i class="fas fa-phone-alt"></i> Hotline: 0364.574.555</a>
+    </div>
+  </div>
+</div>
 <div class="navbar">
   <a href="index.html" class="logo-wrap">
     <img src="logo-thanh-tam-hieu1.png" alt="Logo Thanh Tâm Hiếu">
@@ -226,6 +250,17 @@ footer { background:#222; color:#fff; padding:50px 20px; border-top:5px solid va
     <div class="feature-box"><i class="fas fa-heart"></i><h3>Làm Việc Có Tâm</h3><p>Kỹ thuật viên tỉ mỉ, cẩn thận từng mối hàn, không vẽ bệnh, coi máy của khách như máy của mình.</p></div>
     <div class="feature-box"><i class="fas fa-bolt"></i><h3>Hỗ Trợ Thần Tốc</h3><p>Có mặt nhanh chóng tại các KCN Đồng Nai, Bình Dương. Xử lý sự cố 24/7 để không gián đoạn sản xuất.</p></div>
     <div class="feature-box"><i class="fas fa-tools"></i><h3>Đa Dạng Dịch Vụ</h3><p>Từ sửa máy lạnh gia đình đến thi công hệ thống HVAC, tủ điện công nghiệp cho nhà xưởng lớn.</p></div>
+  </div>
+  <div class="legal-box">
+    <h3><i class="fas fa-building"></i> Hồ sơ năng lực &amp; Thông tin pháp lý</h3>
+    <div class="legal-grid">
+      <div><strong>Đơn vị:</strong> Công ty Điện Lạnh Thanh Tâm Hiếu</div>
+      <div><strong>Trụ sở:</strong> 1423/19/19, KP 35, P. Long Bình, Biên Hòa, Đồng Nai</div>
+      <div><strong>Hotline 24/7:</strong> <a href="tel:0364574555" style="color:var(--primary);font-weight:bold;">0364.574.555</a></div>
+      <div><strong>Email:</strong> DLthanhtamhieu@gmail.com</div>
+      <div><strong>Chứng từ doanh nghiệp:</strong> Hợp đồng, Biên bản nghiệm thu &amp; Hóa đơn VAT đầy đủ</div>
+      <div><strong>Khu vực phục vụ:</strong> KCN Đồng Nai, Bình Dương, Vũng Tàu, TP.HCM</div>
+    </div>
   </div>
 </section>
 
@@ -297,15 +332,15 @@ footer { background:#222; color:#fff; padding:50px 20px; border-top:5px solid va
       <div class="gallery-caption">Lắp đặt máy lạnh giấu trần - TP.HCM</div>
     </div>
     <div class="gallery-item">
-      <img src="ong-gio.jpg" alt="Thi công ống gió" loading="lazy" decoding="async">
+      <img src="thong-gio.jpg" alt="Thi công ống gió" loading="lazy" decoding="async">
       <div class="gallery-caption">Thi công hệ thống ống gió - KCN Nhơn Trạch</div>
     </div>
     <div class="gallery-item">
-      <img src="ve-sinh-may-giat.jpg" alt="Vệ sinh máy giặt" loading="lazy" decoding="async">
+      <img src="may-giat.jpg" alt="Vệ sinh máy giặt" loading="lazy" decoding="async">
       <div class="gallery-caption">Vệ sinh máy giặt lồng ngang - Dĩ An</div>
     </div>
     <div class="gallery-item">
-      <img src="vrv-biet-thu.jpg" alt="Lắp đặt máy lạnh biệt thự" loading="lazy" decoding="async">
+      <img src="H-vac.jpg" alt="Lắp đặt máy lạnh biệt thự" loading="lazy" decoding="async">
       <div class="gallery-caption">Thi công máy lạnh giấu trần - Biệt thự Đồng Nai</div>
     </div>
   </div>

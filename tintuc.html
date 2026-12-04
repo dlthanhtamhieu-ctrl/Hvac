@@ -1,395 +1,443 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Cẩm nang kiến thức điện lạnh Thanh Tâm Hiếu: Mẹo tiết kiệm điện, tư vấn mua máy lạnh, hướng dẫn kỹ thuật và tra cứu mã lỗi.">
-    <meta property="og:title" content="Kiến Thức Điện Lạnh | Thanh Tâm Hiếu">
-    <meta property="og:image" content="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1200&q=80">
-    
-    <title>Kiến Thức & Cẩm Nang Điện Lạnh | Thanh Tâm Hiếu</title>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <!-- Đã đồng bộ tên file logo -->
-    <link rel="icon" type="image/x-icon" href="logo-thanh-tam-hieu1.png">
-    
-    <style>
-        /* --- CẤU HÌNH CHUNG --- */
-        :root { --primary: #0068ff; --secondary: #ffc107; --danger: #dc3545; --dark: #333; --light: #f4f6f9; }
-        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Roboto', sans-serif; }
-        html { scroll-behavior: smooth; }
-        body { background-color: #f9f9f9; color: #333; line-height: 1.6; padding-bottom: 70px; }
-        a { text-decoration: none; color: inherit; transition: 0.3s; }
-        ul { list-style: none; }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-NGCB8WBB');</script>
+<!-- End Google Tag Manager -->
+<meta name="description" content="Mẹo tiết kiệm điện, kỹ thuật HVAC và tra cứu mã lỗi máy lạnh nhanh.">
+<title>Kiến Thức & Cẩm Nang Điện Lạnh | Thanh Tâm Hiếu</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<link rel="icon" type="image/png" href="logo-thanh-tam-hieu1.png">
+<style>
+:root { --primary:#0068ff; --secondary:#ffc107; --danger:#dc3545; --success:#28a745; --dark:#333; --light:#f4f6f9; }
+* { margin:0; padding:0; box-sizing:border-box; font-family:'Segoe UI',Arial,sans-serif; scroll-behavior:smooth; }
+body { background-color:#fff; }
+a { text-decoration:none; color:inherit; transition:0.3s; }
+ul { list-style:none; }
 
-        /* --- HEADER ĐỒNG BỘ --- */
-        header { background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 1000; }
-        .navbar { display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: auto; padding: 10px 20px; height: 80px; position: relative; }
-        
-        /* Logo Image & Text */
-        .logo-wrap { display: flex; align-items: center; }
-        .logo-wrap img { height: 55px; margin-right: 12px; object-fit: contain; } 
-        .logo-text-area { display: flex; flex-direction: column; }
-        .logo-text { font-weight: 900; font-size: 18px; color: var(--primary); text-transform: uppercase; line-height: 1.2; }
-        .slogan { font-size: 11px; color: #666; font-weight: bold; text-transform: uppercase; letter-spacing: 0.5px; }
+.top-bar { background:#004bb5; color:#fff; font-size:13px; padding:7px 20px; }
+.top-bar-inner { max-width:1200px; margin:auto; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; }
+.top-bar-left { display:flex; align-items:center; gap:16px; flex-wrap:wrap; }
+.top-bar-right { display:flex; align-items:center; gap:14px; }
+.top-bar a { color:#fff; font-weight:600; }
+.top-bar a:hover { color:var(--secondary); }
+.top-bar-map { background:rgba(255,255,255,0.15); padding:3px 10px; border-radius:4px; }
+.legal-box { margin-top:35px; background:#f8fafc; border:1px solid #dbeafe; border-left:5px solid var(--primary); border-radius:10px; padding:24px; }
+.legal-box h3 { color:var(--primary); margin-bottom:14px; font-size:1.25em; text-transform:uppercase; }
+.legal-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:12px 24px; font-size:15px; color:#333; }
+.legal-grid div { line-height:1.5; }
+header { background:#fff; box-shadow:0 2px 10px rgba(0,0,0,0.1); position:sticky; top:0; z-index:1000; }
+.navbar { display:flex; justify-content:space-between; align-items:center; max-width:1200px; margin:auto; padding:10px 20px; height:80px; position:relative; }
+.logo-wrap { display:flex; align-items:center; }
+.logo-wrap img { height:55px; margin-right:12px; object-fit:contain; }
+.logo-text-area { display:flex; flex-direction:column; }
+.logo-text { font-weight:900; font-size:18px; color:var(--primary); text-transform:uppercase; line-height:1.2; }
+.slogan { font-size:11px; color:#666; font-weight:bold; text-transform:uppercase; letter-spacing:0.5px; }
+.nav-links { display:flex; align-items:center; }
+.nav-links li { margin-left:20px; }
+.nav-links a { font-weight:500; font-size:15px; text-transform:uppercase; color:var(--dark); }
+.nav-links a:hover, .nav-links a.active { color:var(--primary); font-weight:bold; }
+.btn-header { background:var(--danger); color:white !important; padding:8px 15px; border-radius:5px; }
+.menu-toggle { display:none; font-size:24px; cursor:pointer; color:var(--primary); }
 
-        /* Menu Links */
-        .nav-links { display: flex; align-items: center; }
-        .nav-links li { margin-left: 20px; }
-        .nav-links a { font-weight: 500; font-size: 15px; text-transform: uppercase; color: var(--dark); } 
-        .nav-links a:hover, .nav-links a.active { color: var(--primary); font-weight: bold; }
-        .btn-header { background: var(--danger); color: white !important; padding: 8px 15px; border-radius: 5px; }
+.hero { background:linear-gradient(rgba(0,30,80,0.85),rgba(0,30,80,0.7)),url('banner-cong-ty.jpg'); background-size:cover; background-position:center; color:white; text-align:center; padding:150px 20px; position:relative; }
+.hero h1 { font-size:2.8em; margin-bottom:20px; text-transform:uppercase; font-weight:900; text-shadow:2px 2px 4px rgba(0,0,0,0.5); letter-spacing:1px; }
+.hero p { font-size:1.2em; margin-bottom:10px; text-shadow:1px 1px 2px rgba(0,0,0,0.5); }
+.cta-btn { background:linear-gradient(45deg,#ffc107,#ffdb58); color:#333; padding:18px 40px; font-size:18px; font-weight:bold; border-radius:50px; display:inline-block; transition:0.3s; margin-top:25px; box-shadow:0 4px 15px rgba(255,193,7,0.4); border:2px solid white; }
+.cta-btn:hover { transform:translateY(-3px) scale(1.05); background:white; color:var(--primary); border-color:var(--primary); }
+.cta-call { background:var(--danger); color:#fff; padding:18px 40px; font-size:18px; font-weight:bold; border-radius:50px; display:inline-block; margin:25px 10px 0; border:2px solid #fff; }
 
-        .menu-toggle { display: none; font-size: 24px; cursor: pointer; color: var(--primary); }
+.section { padding:60px 20px; max-width:1200px; margin:auto; }
+.section-title { text-align:center; margin-bottom:40px; }
+.section-title h2 { color:var(--primary); font-size:2.2em; margin-bottom:10px; }
 
-        /* --- NỘI DUNG BLOG --- */
-        .knowledge-banner {
-            background: linear-gradient(135deg, #0068ff, #004080), url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1920&q=80');
-            background-blend-mode: overlay; background-size: cover;
-            color: white; padding: 80px 20px; text-align: center;
-        }
-        .knowledge-banner h1 { font-size: 2.5em; margin-bottom: 10px; text-shadow: 0 2px 4px rgba(0,0,0,0.3); }
-        .knowledge-banner p { font-size: 1.2em; opacity: 0.95; }
-        
-        .category-tabs { display: flex; justify-content: center; gap: 15px; margin: -25px auto 40px; flex-wrap: wrap; padding: 0 10px; position: relative; z-index: 2; }
-        .cat-btn { background: white; padding: 12px 25px; border-radius: 30px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); font-weight: bold; color: #555; border: 1px solid #eee; display: flex; align-items: center; }
-        .cat-btn:hover { background: var(--secondary); color: #000; transform: translateY(-3px); border-color: var(--secondary); }
-        .cat-btn i { margin-right: 8px; }
+.features, .services-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:30px; }
+.feature-box { text-align:center; padding:30px; background:var(--light); border-radius:10px; transition:0.3s; height:100%; }
+.feature-box:hover { transform:translateY(-5px); box-shadow:0 5px 15px rgba(0,0,0,0.1); }
+.feature-box i { font-size:40px; color:var(--primary); margin-bottom:15px; }
+.feature-box p { line-height:1.6; color:#555; }
+.service-card { border:1px solid #eee; border-radius:10px; overflow:hidden; height:100%; display:flex; flex-direction:column; }
+.service-head { background:var(--primary); color:white; padding:15px; text-align:center; font-weight:bold; font-size:1.2em; }
+.service-body { padding:20px; flex-grow:1; }
+.service-body ul li { margin-bottom:12px; padding-left:25px; position:relative; line-height:1.5; }
+.service-body ul li::before { content:"✔"; color:var(--success); position:absolute; left:0; font-weight:bold; }
 
-        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
-        
-        .section-header { 
-            margin-top: 60px; margin-bottom: 30px; display: flex; align-items: center; gap: 10px; 
-            border-bottom: 2px solid #eee; padding-bottom: 10px; scroll-margin-top: 100px; 
-        }
-        .section-header h2 { color: var(--primary); font-size: 24px; text-transform: uppercase; margin: 0; }
-        .section-icon { font-size: 24px; color: var(--secondary); }
+.gallery-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:20px; }
+.gallery-item { position:relative; overflow:hidden; border-radius:10px; box-shadow:0 4px 8px rgba(0,0,0,0.1); cursor:pointer; background:#fff; }
+.gallery-item img { width:100%; height:250px; object-fit:cover; transition:transform 0.3s; display:block; }
+.gallery-item:hover img { transform:scale(1.1); }
+.gallery-caption { position:absolute; bottom:0; background:rgba(0,0,0,0.7); color:white; width:100%; padding:10px; text-align:center; font-size:14px; }
+.click-hint { position:absolute; top:10px; right:10px; background:var(--secondary); color:var(--dark); padding:5px 10px; border-radius:20px; font-size:12px; font-weight:bold; animation:pulse 2s infinite; z-index:2; }
+@keyframes pulse { 0%{transform:scale(1);} 50%{transform:scale(1.1);} 100%{transform:scale(1);} }
 
-        .blog-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; }
-        .blog-card { background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 3px 15px rgba(0,0,0,0.05); transition: 0.3s; display: flex; flex-direction: column; border: 1px solid #eee; height: 100%; }
-        .blog-card:hover { transform: translateY(-5px); box-shadow: 0 15px 30px rgba(0,0,0,0.1); border-color: var(--primary); }
-        .blog-img { height: 200px; width: 100%; object-fit: cover; }
-        .blog-content { padding: 20px; flex-grow: 1; display: flex; flex-direction: column; }
-        
-        .blog-tag { font-size: 11px; font-weight: bold; text-transform: uppercase; padding: 4px 10px; border-radius: 4px; display: inline-block; margin-bottom: 10px; width: fit-content; }
-        .tag-blue { background: #e3f2fd; color: var(--primary); }
-        .tag-yellow { background: #fff3cd; color: #856404; }
-        .tag-green { background: #e8f5e9; color: #2e7d32; }
+.modal { display:none; position:fixed; z-index:10000; left:0; top:0; width:100%; height:100%; overflow:auto; background-color:rgba(0,0,0,0.8); backdrop-filter:blur(5px); }
+.modal-content { background-color:#fefefe; margin:5% auto; padding:25px; border:1px solid #888; width:90%; max-width:800px; border-radius:10px; position:relative; animation:slideDown 0.4s; }
+@keyframes slideDown { from{top:-100px;opacity:0;} to{top:0;opacity:1;} }
+.close-modal { color:#aaa; float:right; font-size:28px; font-weight:bold; cursor:pointer; }
+.close-modal:hover { color:var(--danger); }
+.modal-body { display:flex; flex-direction:column; gap:20px; }
+.modal-image-single img { width:100%; height:350px; object-fit:cover; border-radius:8px; }
+.modal-images { display:flex; gap:10px; }
+.modal-images img { width:50%; height:250px; object-fit:cover; border-radius:8px; }
+.modal-steps { background:#f9f9f9; padding:20px; border-radius:8px; border-left:5px solid var(--primary); }
+.modal-steps h3 { color:var(--primary); margin-bottom:15px; border-bottom:1px solid #ddd; padding-bottom:5px; }
+.modal-steps ul li { margin-bottom:10px; padding-left:25px; position:relative; line-height:1.5; }
+.modal-steps ul li::before { content:"🔹"; position:absolute; left:0; font-size:14px; top:2px; }
 
-        .blog-title { font-size: 18px; font-weight: bold; margin-bottom: 10px; line-height: 1.4; color: #222; }
-        .blog-desc { font-size: 14px; color: #666; margin-bottom: 15px; flex-grow: 1; text-align: justify; }
-        .read-more { color: var(--primary); font-weight: bold; margin-top: auto; display: flex; align-items: center; gap: 5px; font-size: 14px; }
-        .read-more:hover { text-decoration: underline; gap: 8px; }
+.faq-item { background:white; border-bottom:1px solid #ddd; padding:15px; cursor:pointer; transition:0.3s; }
+.faq-item:hover { background:#f9f9f9; }
+.faq-question { display:flex; justify-content:space-between; align-items:center; font-weight:bold; color:var(--dark); font-size:16px; }
+.faq-answer { display:none; margin-top:10px; color:#555; line-height:1.6; border-top:1px dashed #eee; padding-top:10px; }
+.faq-item.active .faq-answer { display:block; animation:fadeIn 0.5s; }
+.faq-icon { transition:transform 0.3s; }
+.faq-item.active .faq-icon { transform:rotate(180deg); color:var(--primary); }
+@keyframes fadeIn { from{opacity:0;} to{opacity:1;} }
 
-        .error-code-section { background: #fff; padding: 40px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); margin-bottom: 60px; border: 1px solid #eee; margin-top: 60px; scroll-margin-top: 100px; }
-        .error-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 20px; margin-top: 20px; }
-        .error-box { text-align: center; padding: 20px; border: 2px dashed #ddd; border-radius: 8px; cursor: pointer; transition: 0.3s; position: relative; overflow: hidden; }
-        .error-box:hover { background: #f0f8ff; border-color: var(--primary); transform: scale(1.02); }
-        .error-box h4 { font-weight: 900; margin-bottom: 5px; font-size: 18px; }
+.review-container { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:20px; }
+.review-card { background:white; padding:25px; border-radius:10px; box-shadow:0 5px 15px rgba(0,0,0,0.05); border-top:4px solid var(--secondary); display:flex; flex-direction:column; justify-content:space-between; }
+.stars { color:#ffc107; font-size:20px; margin-bottom:15px; }
+.review-text { font-style:italic; color:#555; margin-bottom:20px; line-height:1.6; }
+.review-author { display:flex; align-items:center; border-top:1px solid #eee; padding-top:15px; }
+.author-avatar { width:50px; height:50px; background:#eee; border-radius:50%; display:flex; align-items:center; justify-content:center; margin-right:15px; color:#888; font-size:20px; flex-shrink:0; }
+.author-info { display:flex; flex-direction:column; }
+.author-info strong { display:block; color:var(--dark); font-size:15px; margin-bottom:2px; }
+.author-info span { font-size:13px; color:#666; font-weight:normal; }
 
-        .faq-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-bottom: 60px; }
-        .faq-item { background: white; padding: 20px; border-radius: 8px; border-left: 5px solid var(--secondary); box-shadow: 0 2px 5px rgba(0,0,0,0.05); transition: 0.3s; }
-        .faq-item:hover { box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
-        .faq-item h4 { margin-bottom: 10px; color: #333; font-weight: bold; display: flex; align-items: flex-start; gap: 10px; }
-        .faq-item h4 i { color: var(--secondary); margin-top: 3px; }
-        .faq-item p { font-size: 14px; color: #666; margin-left: 25px; }
+.contact-container-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:30px; }
+.map-box { height:100%; min-height:350px; border-radius:10px; overflow:hidden; box-shadow:0 5px 15px rgba(0,0,0,0.1); }
+.map-box iframe { width:100%; height:100%; border:0; }
+.contact-section { background:var(--light); }
+.form-container { background:white; padding:30px; border-radius:10px; box-shadow:0 5px 20px rgba(0,0,0,0.05); }
+.form-group { margin-bottom:20px; }
+.form-group label { display:block; margin-bottom:5px; font-weight:bold; }
+.form-control { width:100%; padding:12px; border:1px solid #ccc; border-radius:5px; }
+.submit-btn { width:100%; background:var(--primary); color:white; padding:15px; border:none; border-radius:5px; font-size:18px; font-weight:bold; cursor:pointer; }
+.submit-btn:disabled { opacity:0.6; cursor:wait; }
 
-        /* --- FOOTER ĐỒNG BỘ --- */
-        footer { background: #222; color: #fff; padding: 50px 20px; border-top: 5px solid var(--primary); text-align: left; }
-        .footer-grid { max-width: 1200px; margin: auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 40px; }
-        .footer-col h3 { color: var(--secondary); margin-bottom: 20px; font-size: 18px; text-transform: uppercase; }
-        .footer-col ul li { margin-bottom: 10px; }
-        .footer-col a:hover { color: var(--secondary); }
+footer { background:#222; color:#fff; padding:50px 20px; border-top:5px solid var(--primary); text-align:left; }
+.footer-grid { max-width:1200px; margin:auto; display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:40px; }
+.footer-col h3 { color:var(--secondary); margin-bottom:20px; font-size:18px; text-transform:uppercase; }
+.footer-col ul li { margin-bottom:10px; }
+.footer-col a:hover { color:var(--secondary); }
 
-        /* --- NÚT GỌI RUNG --- */
-        .phone-ring-wrap { position: fixed; bottom: 85px; left: 20px; z-index: 9999; }
-        .zalo-ring-wrap { position: fixed; bottom: 20px; left: 20px; z-index: 9999; }
-        .circle-fill { width: 60px; height: 60px; border-radius: 100%; background-color: var(--danger); opacity: 0.3; position: absolute; animation: circle-anim 1.2s infinite ease-in-out; }
-        .zalo-circle-fill { background-color: #0068ff; }
-        .circle-img { width: 45px; height: 45px; border-radius: 100%; background-color: var(--danger); display: flex; align-items: center; justify-content: center; color: white; font-size: 22px; position: relative; animation: img-anim 1s infinite ease-in-out; }
-        .zalo-img { background-color: #0068ff; animation: none; }
-        .zalo-img img { width: 25px; }
-        
-        @keyframes circle-anim { 0% { transform: scale(1); } 50% { transform: scale(1.5); opacity: 0; } 100% { transform: scale(1); opacity: 0; } }
-        @keyframes img-anim { 0% { transform: rotate(0); } 10% { transform: rotate(-25deg); } 20% { transform: rotate(25deg); } 30% { transform: rotate(-25deg); } 40% { transform: rotate(25deg); } 50% { transform: rotate(0); } }
+.floating-contact { position:fixed; bottom:24px; left:20px; z-index:9999; display:flex; flex-direction:column; gap:22px; }
+.ring-btn-wrap { position:relative; width:48px; height:48px; display:flex; align-items:center; justify-content:center; }
+.circle-fill { width:48px; height:48px; border-radius:50%; background-color:var(--danger); opacity:0.35; position:absolute; top:0; left:0; pointer-events:none; animation:circle-anim 1.4s infinite ease-in-out; }
+.zalo-circle-fill { background-color:#0068ff; }
+.circle-img { width:48px; height:48px; border-radius:50%; background-color:var(--danger); display:flex; align-items:center; justify-content:center; color:#fff; font-size:20px; position:relative; z-index:2; box-shadow:0 4px 12px rgba(0,0,0,0.2); animation:img-anim 1.2s infinite ease-in-out; }
+.zalo-img { background-color:#0068ff; animation:none; font-weight:800; font-size:13px; letter-spacing:0.3px; }
+.fb-circle-fill { background-color:#1877f2; }
+.fb-img { background-color:#1877f2; animation:none; font-size:20px; }
+.fb-plugin-wrap { max-width:500px; margin:auto; background:#fff; border-radius:10px; box-shadow:0 5px 15px rgba(0,0,0,0.08); padding:15px; text-align:center; }
+.fb-plugin-wrap iframe { width:100%; max-width:500px; height:420px; border:none; overflow:hidden; }
+@keyframes circle-anim { 0%{transform:scale(1);opacity:0.4;} 100%{transform:scale(1.65);opacity:0;} }
+@keyframes img-anim { 0%,50%,100%{transform:rotate(0);} 10%,30%{transform:rotate(-18deg);} 20%,40%{transform:rotate(18deg);} }
 
-        /* MOBILE CONTACT BAR */
-        .contact-bar-mobile { display: none; position: fixed; bottom: 0; left: 0; width: 100%; background: #fff; box-shadow: 0 -2px 10px rgba(0,0,0,0.1); z-index: 9999; justify-content: space-around; padding: 10px 0; border-top: 1px solid #eee; }
-        .contact-item { display: flex; flex-direction: column; align-items: center; font-size: 12px; font-weight: bold; flex: 1; color: var(--dark); }
-        .contact-item i { font-size: 20px; margin-bottom: 5px; }
+.partner-wrap { padding:20px 0; background:#fff; border-bottom:1px solid #eee; overflow:hidden; margin-bottom:20px; }
+.partner-title-text { text-align:center; color:#777; font-size:14px; text-transform:uppercase; letter-spacing:2px; font-weight:bold; margin-bottom:20px; }
+.partner-track { display:flex; width:calc(200px * 16); animation:scrollPartner 30s linear infinite; }
+.partner-logo { width:200px; height:80px; margin:0 15px; display:flex; justify-content:center; align-items:center; border:1px solid #f0f0f0; border-radius:8px; background:#fff; }
+.partner-logo img { max-width:80%; max-height:80%; object-fit:contain; filter:grayscale(100%); transition:0.3s; }
+.partner-logo:hover img { filter:grayscale(0%); transform:scale(1.1); }
+@keyframes scrollPartner { 0%{transform:translateX(0);} 100%{transform:translateX(calc(-200px * 8));} }
 
-        /* RESPONSIVE */
-        @media (max-width: 768px) {
-            .menu-toggle { display: block; }
-            .nav-links { 
-                display: none; position: absolute; top: 80px; left: 0; width: 100%; 
-                background: white; flex-direction: column; align-items: flex-start;
-                box-shadow: 0 5px 10px rgba(0,0,0,0.1); padding: 0; 
-            }
-            .nav-links.active { display: flex; }
-            .nav-links li { width: 100%; margin: 0; }
-            .nav-links a { display: block; padding: 15px 20px; border-bottom: 1px solid #eee; width: 100%; }
-            .nav-links .btn-header { display: block; text-align: center; width: 90%; margin: 10px auto; }
-            
-            .category-tabs { margin-top: 20px; gap: 10px; }
-            .cat-btn { padding: 10px 15px; font-size: 13px; flex: 1 1 40%; justify-content: center; }
-            .knowledge-banner h1 { font-size: 1.8em; }
+.contact-bar-mobile { display:none; position:fixed; bottom:0; left:0; width:100%; background:#fff; box-shadow:0 -2px 10px rgba(0,0,0,0.1); z-index:9999; justify-content:space-around; padding:10px 0; border-top:1px solid #eee; }
+.contact-item { display:flex; flex-direction:column; align-items:center; font-size:12px; font-weight:bold; flex:1; color:var(--dark); }
+.contact-item i { font-size:20px; margin-bottom:5px; }
 
-            /* Hiện thanh liên hệ dưới cùng cho mobile và đẩy nút rung lên */
-            .contact-bar-mobile { display: flex; }
-            .phone-ring-wrap { bottom: 140px !important; }
-            .zalo-ring-wrap { bottom: 70px !important; }
-        }
-    </style>
+@media (max-width:768px) {
+  .top-bar { display:none; }
+  body { padding-bottom:70px; }
+  .menu-toggle { display:block; }
+  .nav-links { display:none; position:absolute; top:80px; left:0; width:100%; background:white; flex-direction:column; align-items:flex-start; box-shadow:0 5px 10px rgba(0,0,0,0.1); padding:0; }
+  .nav-links.active { display:flex; }
+  .nav-links li { width:100%; margin:0; }
+  .nav-links a { display:block; padding:15px 20px; border-bottom:1px solid #eee; width:100%; }
+  .nav-links .btn-header { display:block; text-align:center; width:90%; margin:10px auto; }
+  .modal-images { flex-direction:column; }
+  .modal-images img { width:100%; height:200px; }
+  .modal-image-single img { height:200px; }
+  .contact-container-grid { grid-template-columns:1fr; }
+  .contact-bar-mobile { display:flex; }
+  .floating-contact { display:none; }
+  .hero { padding:60px 20px; }
+  .hero h1 { font-size:1.7em; }
+  .cta-btn, .cta-call { display:block; margin:15px auto 0; max-width:320px; padding:15px 20px; }
+}
+</style>
+
+<style>
+.page-banner { background:linear-gradient(rgba(0,30,80,0.85),rgba(0,30,80,0.75)),url('banner-cong-ty.jpg'); background-size:cover; background-position:center; color:#fff; text-align:center; padding:70px 20px; }
+.page-banner h1 { font-size:2.3em; text-transform:uppercase; font-weight:900; margin-bottom:10px; }
+.page-banner p { font-size:1.1em; opacity:0.95; max-width:760px; margin:auto; }
+.price-table { width:100%; border-collapse:collapse; margin-top:15px; background:#fff; box-shadow:0 4px 12px rgba(0,0,0,0.06); border-radius:8px; overflow:hidden; }
+.price-table th { background:var(--primary); color:#fff; padding:13px 15px; text-align:left; font-size:15px; }
+.price-table td { padding:12px 15px; border-bottom:1px solid #eee; font-size:15px; color:#333; }
+.price-table tr:nth-child(even) td { background:#f9fbfd; }
+.price-highlight { color:var(--danger); font-weight:bold; white-space:nowrap; }
+.filter-bar { display:flex; justify-content:center; gap:12px; flex-wrap:wrap; margin-bottom:30px; }
+.filter-btn { padding:10px 22px; border:2px solid var(--primary); background:#fff; color:var(--primary); border-radius:30px; font-weight:bold; cursor:pointer; transition:0.25s; }
+.filter-btn.active, .filter-btn:hover { background:var(--primary); color:#fff; }
+.stats-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:20px; margin-bottom:40px; }
+.stat-card { background:var(--primary); color:#fff; padding:25px; border-radius:10px; text-align:center; }
+.stat-card strong { display:block; font-size:2.2em; color:var(--secondary); margin-bottom:5px; }
+.ba-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:20px; margin-top:20px; }
+.ba-card { background:#fff; border-radius:10px; overflow:hidden; box-shadow:0 4px 12px rgba(0,0,0,0.08); text-align:center; }
+.ba-card img { width:100%; height:240px; object-fit:cover; display:block; }
+.ba-label { padding:10px; font-weight:bold; color:#fff; background:var(--primary); }
+.ba-label.before { background:var(--danger); }
+.ba-label.after { background:var(--success); }
+.tab-bar { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:20px; }
+.tab-btn { padding:9px 18px; border:1px solid #cbd5e1; background:#fff; border-radius:6px; font-weight:bold; cursor:pointer; }
+.tab-btn.active { background:var(--primary); color:#fff; border-color:var(--primary); }
+.article-card { background:#fff; border:1px solid #e2e8f0; border-radius:10px; padding:22px; box-shadow:0 3px 10px rgba(0,0,0,0.04); }
+.article-card h3 { color:var(--primary); margin-bottom:10px; font-size:1.15em; }
+.article-card ul li { margin-bottom:8px; padding-left:20px; position:relative; line-height:1.5; color:#444; }
+.article-card ul li::before { content:"•"; color:var(--primary); position:absolute; left:0; font-weight:bold; }
+.cta-strip { background:linear-gradient(135deg,#0068ff,#004bb5); color:#fff; padding:35px 20px; border-radius:12px; text-align:center; margin-top:40px; }
+.cta-strip h3 { font-size:1.6em; margin-bottom:10px; }
+</style>
+
 </head>
 <body>
-
-    <header>
-        <div class="navbar">
-            <a href="index.html" class="logo-wrap">
-                <img src="logo-thanh-tam-hieu1.png" alt="Logo Thanh Tâm Hiếu">
-                <div class="logo-text-area">
-                    <span class="logo-text">Thanh Tâm Hiếu</span>
-                    <span class="slogan">Uy Tín - Tận Tâm - Chuyên Nghiệp</span>
-                </div>
-            </a>
-            
-            <div class="menu-toggle" onclick="toggleMenu()">
-                <i class="fas fa-bars"></i>
-            </div>
-
-            <ul class="nav-links" id="navLinks">
-                <li><a href="index.html">Trang chủ</a></li>
-                <li><a href="dandung.html">Dân dụng</a></li>
-                <li><a href="congnghiep.html">Công nghiệp</a></li>
-                <li><a href="duan.html">Dự án</a></li>
-                <li><a href="tintuc.html" class="active">Kiến thức</a></li>
-                <li><a href="banggia.html">Bảng giá</a></li>
-                <li><a href="tel:0364574555" class="btn-header"><i class="fas fa-phone-alt"></i> 0364.574.555</a></li>
-            </ul>
-        </div>
-    </header>
-
-    <div class="knowledge-banner">
-        <h1>CẨM NANG ĐIỆN LẠNH</h1>
-        <p>Kiến thức hữu ích - Mẹo vặt gia đình - Kỹ thuật chuyên sâu</p>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NGCB8WBB" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<header>
+<div class="top-bar">
+  <div class="top-bar-inner">
+    <div class="top-bar-left">
+      <span><i class="fas fa-map-marker-alt"></i> 1423/19/19, KP 35, P. Long Bình, Biên Hòa, Đồng Nai</span>
+      <span><i class="fas fa-envelope"></i> DLthanhtamhieu@gmail.com</span>
     </div>
-
-    <div class="category-tabs">
-        <a href="#meo-vat" class="cat-btn"><i class="fas fa-home"></i> Mẹo gia đình</a>
-        <a href="#tu-van" class="cat-btn"><i class="fas fa-shopping-cart"></i> Tư vấn mua</a>
-        <a href="#ky-thuat" class="cat-btn"><i class="fas fa-tools"></i> Kỹ thuật</a>
-        <a href="#ma-loi" class="cat-btn"><i class="fas fa-book-medical"></i> Tra cứu lỗi</a>
+    <div class="top-bar-right">
+      <a href="https://www.google.com/maps/dir/?api=1&amp;destination=1423%2F19%2F19%2C%20KP%2035%2C%20Long%20B%C3%ACnh%2C%20Bi%C3%AAn%20H%C3%B2a%2C%20%C4%90%E1%BB%93ng%20Nai" target="_blank" rel="noopener" class="top-bar-map"><i class="fas fa-directions"></i> Chỉ đường</a>
+      <a href="tel:0364574555"><i class="fas fa-phone-alt"></i> Hotline: 0364.574.555</a>
     </div>
-
-    <div class="container">
-        
-        <div id="meo-vat" class="section-header">
-            <i class="fas fa-leaf section-icon"></i>
-            <h2>MẸO HAY GIA ĐÌNH</h2>
-        </div>
-        <div class="blog-grid">
-            <article class="blog-card">
-                <img src="https://images.unsplash.com/photo-1517430348701-460d37d2871f?auto=format&fit=crop&w=600&q=80" class="blog-img" alt="Tiết kiệm điện">
-                <div class="blog-content">
-                    <span class="blog-tag tag-blue">Tiết kiệm</span>
-                    <h3 class="blog-title">5 Cách dùng máy lạnh tiết kiệm 50% tiền điện</h3>
-                    <p class="blog-desc">Bật mí chế độ Dry, cách chỉnh nhiệt độ chuẩn 26 độ C và vệ sinh lưới lọc giúp hóa đơn tiền điện giảm đáng kể.</p>
-                    <a href="#" class="read-more">Xem chi tiết <i class="fas fa-arrow-right"></i></a>
-                </div>
-            </article>
-            <article class="blog-card">
-                <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=600&q=80" class="blog-img" alt="Máy chảy nước">
-                <div class="blog-content">
-                    <span class="blog-tag tag-blue">Sự cố</span>
-                    <h3 class="blog-title">Tại sao máy lạnh chảy nước ướt tường?</h3>
-                    <p class="blog-desc">Nguyên nhân chủ yếu do tắc ống thoát nước hoặc máy quá bẩn. Hướng dẫn cách thông tắc nhanh tại nhà.</p>
-                    <a href="#" class="read-more">Xem chi tiết <i class="fas fa-arrow-right"></i></a>
-                </div>
-            </article>
-            <article class="blog-card">
-                <img src="https://images.unsplash.com/photo-1599407358172-cd41416955a4?auto=format&fit=crop&w=600&q=80" class="blog-img" alt="Remote máy lạnh">
-                <div class="blog-content">
-                    <span class="blog-tag tag-blue">Hướng dẫn</span>
-                    <h3 class="blog-title">Giải mã các ký hiệu lạ trên Remote</h3>
-                    <p class="blog-desc">Chế độ Cool, Dry, Fan, Heat khác nhau thế nào? Ý nghĩa biểu tượng hình cây thông, giọt nước là gì?</p>
-                    <a href="#" class="read-more">Xem chi tiết <i class="fas fa-arrow-right"></i></a>
-                </div>
-            </article>
-        </div>
-
-        <div id="tu-van" class="section-header">
-            <i class="fas fa-shopping-cart section-icon"></i>
-            <h2>TƯ VẤN MUA SẮM</h2>
-        </div>
-        <div class="blog-grid">
-            <article class="blog-card">
-                <img src="https://images.unsplash.com/photo-1556740738-b6a63e27c4df?auto=format&fit=crop&w=600&q=80" class="blog-img" alt="Mua máy lạnh">
-                <div class="blog-content">
-                    <span class="blog-tag tag-yellow">Mua sắm</span>
-                    <h3 class="blog-title">Nên mua máy Inverter hay máy thường (Mono)?</h3>
-                    <p class="blog-desc">Nếu bạn dùng dưới 4 tiếng/ngày, máy Mono bền và rẻ hơn. Đừng lãng phí tiền nếu không hiểu rõ nhu cầu.</p>
-                    <a href="#" class="read-more">Xem chi tiết <i class="fas fa-arrow-right"></i></a>
-                </div>
-            </article>
-            <article class="blog-card">
-                <img src="https://images.unsplash.com/photo-1615870216519-2f9fa575fa3c?auto=format&fit=crop&w=600&q=80" class="blog-img" alt="Hãng máy lạnh">
-                <div class="blog-content">
-                    <span class="blog-tag tag-yellow">Review</span>
-                    <h3 class="blog-title">Top 3 hãng máy lạnh "Nồi đồng cối đá" 2026</h3>
-                    <p class="blog-desc">Đánh giá thực tế Daikin, Panasonic và Casper: Hãng nào làm lạnh nhanh nhất? Hãng nào ít hỏng vặt nhất?</p>
-                    <a href="#" class="read-more">Xem chi tiết <i class="fas fa-arrow-right"></i></a>
-                </div>
-            </article>
-            <article class="blog-card">
-                <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=600&q=80" class="blog-img" alt="Tính công suất">
-                <div class="blog-content">
-                    <span class="blog-tag tag-yellow">Kinh nghiệm</span>
-                    <h3 class="blog-title">Cách tính công suất máy lạnh chuẩn theo m3</h3>
-                    <p class="blog-desc">Phòng 15m2 dùng 1HP hay 1.5HP? Công thức tính chuẩn để máy không bị quá tải và bền bỉ hơn.</p>
-                    <a href="#" class="read-more">Xem chi tiết <i class="fas fa-arrow-right"></i></a>
-                </div>
-            </article>
-        </div>
-
-        <div id="ky-thuat" class="section-header">
-            <i class="fas fa-cogs section-icon"></i>
-            <h2>KỸ THUẬT CÔNG NGHIỆP</h2>
-        </div>
-        <div class="blog-grid">
-            <article class="blog-card">
-                <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=600&q=80" class="blog-img" alt="VRV Chiller">
-                <div class="blog-content">
-                    <span class="blog-tag tag-green">HVAC</span>
-                    <h3 class="blog-title">So sánh hệ thống VRV và Chiller cho nhà xưởng</h3>
-                    <p class="blog-desc">Phân tích chi phí đầu tư và vận hành giữa giải nhiệt gió (VRV) và giải nhiệt nước (Chiller) cho KCN.</p>
-                    <a href="#" class="read-more">Xem chi tiết <i class="fas fa-arrow-right"></i></a>
-                </div>
-            </article>
-            <article class="blog-card">
-                <img src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=600&q=80" class="blog-img" alt="An toàn điện">
-                <div class="blog-content">
-                    <span class="blog-tag tag-green">An toàn</span>
-                    <h3 class="blog-title">Tiêu chuẩn đấu nối tủ điện ATS và MSB</h3>
-                    <p class="blog-desc">Quy định về an toàn điện, tính toán tiết diện dây dẫn và thiết bị bảo vệ chống dòng rò trong công nghiệp.</p>
-                    <a href="#" class="read-more">Xem chi tiết <i class="fas fa-arrow-right"></i></a>
-                </div>
-            </article>
-            <article class="blog-card">
-                <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=600&q=80" class="blog-img" alt="Bảo trì">
-                <div class="blog-content">
-                    <span class="blog-tag tag-green">Bảo trì</span>
-                    <h3 class="blog-title">Checklist 20 bước bảo trì hệ thống lạnh trung tâm</h3>
-                    <p class="blog-desc">Quy trình chuẩn để kiểm tra áp suất gas, dòng điện block nén và vệ sinh tháp giải nhiệt đúng cách.</p>
-                    <a href="#" class="read-more">Xem chi tiết <i class="fas fa-arrow-right"></i></a>
-                </div>
-            </article>
-        </div>
-
-        <div id="ma-loi" class="error-code-section">
-            <div style="text-align: center; margin-bottom: 20px;">
-                <h2 style="color: var(--primary); text-transform: uppercase;">🔍 Tra cứu mã lỗi nhanh</h2>
-                <p>Chọn hãng máy lạnh bạn đang sử dụng để được hỗ trợ</p>
-            </div>
-            <div class="error-grid">
-                <div class="error-box" onclick="showError('Daikin')">
-                    <h4 style="color: #0097e0">DAIKIN</h4>
-                    <p style="font-size: 13px;">U4, L5, E7, H6...</p>
-                </div>
-                <div class="error-box" onclick="showError('Panasonic')">
-                    <h4 style="color: #004080">PANASONIC</h4>
-                    <p style="font-size: 13px;">Nháy đèn Timer</p>
-                </div>
-                <div class="error-box" onclick="showError('Toshiba')">
-                    <h4 style="color: #ff0000">TOSHIBA</h4>
-                    <p style="font-size: 13px;">Lỗi 04, 1C, 1D...</p>
-                </div>
-                <div class="error-box" onclick="showError('LG')">
-                    <h4 style="color: #a50034">LG</h4>
-                    <p style="font-size: 13px;">Chớp đèn báo lỗi</p>
-                </div>
-            </div>
-        </div>
-
-        <div class="section-header">
-            <i class="fas fa-question-circle section-icon"></i>
-            <h2>CÂU HỎI THƯỜNG GẶP</h2>
-        </div>
-        <div class="faq-grid">
-            <div class="faq-item">
-                <h4><i class="fas fa-comment-dots"></i> Bao lâu nên vệ sinh máy lạnh 1 lần?</h4>
-                <p>Nhà ở: 4-6 tháng/lần. Công ty/Văn phòng: 2-3 tháng/lần. Nhà xưởng nhiều bụi: 1 tháng/lần.</p>
-            </div>
-            <div class="faq-item">
-                <h4><i class="fas fa-comment-dots"></i> Máy Inverter có thực sự tiết kiệm?</h4>
-                <p>Có, nhưng phải dùng liên tục trên 4 tiếng/ngày và lắp đúng công suất. Nếu bật tắt liên tục thì sẽ tốn điện hơn máy thường.</p>
-            </div>
-            <div class="faq-item">
-                <h4><i class="fas fa-comment-dots"></i> Tại sao máy lạnh có mùi hôi?</h4>
-                <p>Do nấm mốc trong dàn lạnh hoặc ống nước thải nối trực tiếp với ống cống mà không có bẫy nước (xi-phông).</p>
-            </div>
-        </div>
-
+  </div>
+</div>
+<div class="navbar">
+  <a href="index.html" class="logo-wrap">
+    <img src="logo-thanh-tam-hieu1.png" alt="Logo Thanh Tâm Hiếu">
+    <div class="logo-text-area">
+      <span class="logo-text">Thanh Tâm Hiếu</span>
+      <span class="slogan">Uy Tín - Tận Tâm - Chuyên Nghiệp</span>
     </div>
+  </a>
+  <div class="menu-toggle" onclick="toggleMenu()"><i class="fas fa-bars"></i></div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Trang chủ</a></li>
+    <li><a href="dandung.html">Dân dụng</a></li>
+    <li><a href="congnghiep.html">Công nghiệp</a></li>
+    <li><a href="duan.html">Dự án</a></li>
+    <li><a href="tintuc.html" class="active">Kiến thức</a></li>
+    <li><a href="banggia.html">Bảng giá</a></li>
+    <li><a href="tel:0364574555" class="btn-header"><i class="fas fa-phone-alt"></i> 0364.574.555</a></li>
+  </ul>
+</div>
+</header>
 
-    <footer>
-        <div class="footer-grid">
-            <div class="footer-col">
-                <h3>VỀ CHÚNG TÔI</h3>
-                <p>Thanh Tâm Hiếu cam kết mang đến dịch vụ điện lạnh Chất lượng - Uy tín - Giá cả hợp lý nhất tại Đồng Nai.</p>
-            </div>
-            <div class="footer-col">
-                <h3>LIÊN HỆ</h3>
-                <ul>
-                    <li><i class="fas fa-map-marker-alt"></i> 1423/19/19, KP 35, P. Long Bình, Đồng Nai</li>
-                    <li><i class="fas fa-phone-alt"></i> 0364.574.555</li>
-                    <li><i class="fas fa-envelope"></i> DLthanhtamhieu@gmail.com</li>
-                </ul>
-            </div>
-            <div class="footer-col">
-                <h3>ĐƯỜNG DẪN</h3>
-                <ul>
-                    <li><a href="dandung.html">Dịch vụ Dân dụng</a></li>
-                    <li><a href="congnghiep.html">Dịch vụ Công nghiệp</a></li>
-                    <li><a href="banggia.html">Bảng giá</a></li>
-                </ul>
-            </div>
-        </div>
-        <div style="text-align: center; margin-top: 40px; border-top: 1px solid #444; padding-top: 20px; font-size: 13px;">
-            &copy; 2026 Thanh Tâm Hiếu. All rights reserved.
-        </div>
-    </footer>
+<section class="page-banner">
+  <h1>KIẾN THỨC &amp; CẨM NANG ĐIỆN LẠNH</h1>
+  <p>Chia sẻ kinh nghiệm sử dụng tiết kiệm điện, kỹ thuật bảo trì HVAC và tra cứu bảng mã lỗi máy lạnh nhanh.</p>
+</section>
 
-    <!-- BỔ SUNG HTML THANH LIÊN HỆ CHO MOBILE -->
-    <div class="contact-bar-mobile">
-        <a href="tel:0364574555" class="contact-item" style="color: var(--success);"><i class="fas fa-phone-alt"></i> <span>Gọi Ngay</span></a>
-        <a href="https://zalo.me/0364574555" class="contact-item" style="color: var(--primary);"><i class="fas fa-comment-dots"></i> <span>Chat Zalo</span></a>
-        <a href="https://goo.gl/maps/placeholder" class="contact-item" style="color: var(--danger);"><i class="fas fa-map-marker-alt"></i> <span>Chỉ Đường</span></a>
+<section class="section">
+  <div class="section-title"><h2>CHUYÊN MỤC KIẾN THỨC</h2></div>
+  <div class="services-grid">
+    <div class="article-card">
+      <h3><i class="fas fa-home"></i> Mẹo dùng máy lạnh gia đình</h3>
+      <ul>
+        <li>5 cách dùng máy lạnh tiết kiệm đến 50% tiền điện mỗi tháng.</li>
+        <li>Nguyên nhân máy lạnh chảy nước trong phòng &amp; cách xử lý nhanh.</li>
+        <li>Giải mã các ký hiệu trên remote máy lạnh (Cool, Dry, Fan, Eco...).</li>
+      </ul>
     </div>
-
-    <div class="phone-ring-wrap">
-        <div class="circle-fill"></div>
-        <a href="tel:0364574555" class="circle-img"><i class="fas fa-phone-alt"></i></a>
+    <div class="article-card">
+      <h3><i class="fas fa-shopping-cart"></i> Tư vấn chọn mua &amp; công suất</h3>
+      <ul>
+        <li>So sánh máy lạnh Inverter và máy thường (Mono): khi nào nên chọn?</li>
+        <li>Top 3 hãng máy lạnh bền, dễ sửa chữa năm 2026: Daikin, Panasonic, Casper.</li>
+        <li>Cách tính công suất máy lạnh chuẩn theo diện tích/thể tích phòng (~600 BTU/m²).</li>
+      </ul>
     </div>
-    <div class="zalo-ring-wrap">
-        <div class="circle-fill zalo-circle-fill"></div>
-        <a href="https://zalo.me/0364574555" target="_blank" class="circle-img zalo-img">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Icon_of_Zalo.svg/1200px-Icon_of_Zalo.svg.png" alt="Zalo">
-        </a>
+    <div class="article-card">
+      <h3><i class="fas fa-cogs"></i> Kỹ thuật công nghiệp (HVAC &amp; M&amp;E)</h3>
+      <ul>
+        <li>So sánh hệ thống VRV/VRF và Water Chiller cho nhà xưởng lớn.</li>
+        <li>Tiêu chuẩn đấu nối tủ chuyển nguồn ATS và tủ tổng MSB an toàn.</li>
+        <li>Checklist 20 bước bảo trì hệ thống điều hòa trung tâm định kỳ.</li>
+      </ul>
     </div>
+  </div>
+</section>
 
-    <script>
-        // Hàm đóng mở menu mobile
-        function toggleMenu() {
-            var nav = document.getElementById("navLinks");
-            nav.classList.toggle("active");
-        }
+<section class="section" style="background:#f8fafc;">
+  <div class="section-title"><h2>TRA CỨU MÃ LỖI MÁY LẠNH NHANH</h2></div>
+  <div class="tab-bar">
+    <button class="tab-btn active" onclick="showBrand('daikin', this)">Daikin</button>
+    <button class="tab-btn" onclick="showBrand('panasonic', this)">Panasonic</button>
+    <button class="tab-btn" onclick="showBrand('toshiba', this)">Toshiba</button>
+    <button class="tab-btn" onclick="showBrand('lg', this)">LG</button>
+  </div>
+  <table class="price-table" id="errorTable">
+    <thead><tr><th>Mã lỗi</th><th>Nguyên nhân thường gặp</th><th>Hướng xử lý</th></tr></thead>
+    <tbody id="errorBody"></tbody>
+  </table>
+</section>
 
-        // Hàm hiển thị thông báo lỗi
-        function showError(brand) {
-            alert("Bạn đang gặp vấn đề với máy lạnh " + brand + "?\n\nHãy gọi ngay Hotline 0364.574.555 hoặc kết bạn Zalo để kỹ thuật viên hướng dẫn khắc phục nhanh nhất!");
-        }
-    </script>
+<footer>
+  <div class="footer-grid">
+    <div class="footer-col"><h3>VỀ CHÚNG TÔI</h3><p>Thanh Tâm Hiếu cam kết mang đến dịch vụ điện lạnh Chất lượng - Uy tín - Giá cả hợp lý nhất tại Đồng Nai.</p></div>
+    <div class="footer-col"><h3>LIÊN HỆ</h3><ul>
+      <li><i class="fas fa-map-marker-alt"></i> 1423/19/19, KP 35, P. Long Bình, Đồng Nai</li>
+      <li><i class="fas fa-phone-alt"></i> 0364.574.555</li>
+      <li><i class="fas fa-envelope"></i> DLthanhtamhieu@gmail.com</li>
+      <li><i class="fab fa-facebook"></i> <a href="https://www.facebook.com/DLThanhTamHieu" target="_blank" rel="noopener">Facebook: Điện Lạnh Thanh Tâm Hiếu</a></li>
+    </ul></div>
+    <div class="footer-col"><h3>ĐƯỜNG DẪN</h3><ul>
+      <li><a href="dandung.html">Dịch vụ Dân dụng</a></li>
+      <li><a href="congnghiep.html">Dịch vụ Công nghiệp</a></li>
+      <li><a href="banggia.html">Bảng giá</a></li>
+    </ul></div>
+  </div>
+  <div style="text-align:center;margin-top:40px;border-top:1px solid #444;padding-top:20px;font-size:13px;">© 2026 Thanh Tâm Hiếu. All rights reserved.</div>
+</footer>
 
+<div class="contact-bar-mobile">
+  <a href="tel:0364574555" class="contact-item" style="color:var(--success);"><i class="fas fa-phone-alt"></i> <span>Gọi Ngay</span></a>
+  <a href="https://zalo.me/0364574555" class="contact-item" style="color:var(--primary);"><i class="fas fa-comment-dots"></i> <span>Chat Zalo</span></a>
+  <a href="https://www.facebook.com/DLThanhTamHieu" target="_blank" rel="noopener" class="contact-item" style="color:#1877f2;"><i class="fab fa-facebook-f"></i> <span>Facebook</span></a>
+  <a href="https://www.google.com/maps/dir/?api=1&amp;destination=1423%2F19%2F19%2C%20KP%2035%2C%20Long%20B%C3%ACnh%2C%20Bi%C3%AAn%20H%C3%B2a%2C%20%C4%90%E1%BB%93ng%20Nai" class="contact-item" style="color:var(--danger);"><i class="fas fa-map-marker-alt"></i> <span>Chỉ Đường</span></a>
+</div>
+
+<div class="floating-contact">
+  <div class="ring-btn-wrap">
+    <div class="circle-fill"></div>
+    <a href="tel:0364574555" class="circle-img" aria-label="Gọi ngay 0364.574.555">
+      <i class="fas fa-phone-alt"></i>
+    </a>
+  </div>
+  <div class="ring-btn-wrap">
+    <div class="circle-fill zalo-circle-fill"></div>
+    <a href="https://zalo.me/0364574555" target="_blank" rel="noopener" class="circle-img zalo-img" aria-label="Chat Zalo">
+      Zalo
+    </a>
+  </div>
+  <div class="ring-btn-wrap">
+    <div class="circle-fill fb-circle-fill"></div>
+    <a href="https://www.facebook.com/DLThanhTamHieu" target="_blank" rel="noopener" class="circle-img fb-img" aria-label="Fanpage Facebook">
+      <i class="fab fa-facebook-f"></i>
+    </a>
+  </div>
+</div>
+
+<div id="vrfModal" class="modal"><div class="modal-content"><span class="close-modal" onclick="closeModal('vrfModal')">×</span><h2 style="color:var(--primary);text-align:center;">QUY TRÌNH BẢO DƯỠNG VRF</h2><div class="modal-body"><div class="modal-images"><img src="vrf-dan-nong.jpg" alt="Dàn nóng" loading="lazy"><img src="vrf-dan-lanh.jpg" alt="Dàn lạnh" loading="lazy"></div><div class="modal-steps"><h3>5 Bước thực hiện:</h3><ul><li>B1: Kiểm tra thông số vận hành.</li><li>B2: Vệ sinh Dàn Lạnh (Che chắn kỹ).</li><li>B3: Vệ sinh Dàn Nóng.</li><li>B4: Thông tắc nước ngưng.</li><li>B5: Chạy thử máy.</li></ul></div></div></div></div>
+
+<div id="tudienModal" class="modal"><div class="modal-content"><span class="close-modal" onclick="closeModal('tudienModal')">×</span><h2 style="color:var(--primary);text-align:center;">QUY TRÌNH LẮP TỦ ĐIỆN</h2><div class="modal-body"><div class="modal-image-single"><img src="tu-dien.jpg" alt="Tủ điện" loading="lazy"></div><div class="modal-steps"><h3>Các bước thi công:</h3><ul><li>B1: Khảo sát tải, thiết kế.</li><li>B2: Gia công vỏ, đột lỗ.</li><li>B3: Đấu nối dây, bấm cos.</li><li>B4: Kiểm tra nguội.</li><li>B5: Đóng điện bàn giao.</li></ul></div></div></div></div>
+
+<div id="kholanhModal" class="modal"><div class="modal-content"><span class="close-modal" onclick="closeModal('kholanhModal')">×</span><h2 style="color:var(--primary);text-align:center;">QUY TRÌNH BẢO TRÌ KHO LẠNH</h2><div class="modal-body"><div class="modal-image-single"><img src="kho-lanh.jpg" alt="Kho lạnh" loading="lazy"></div><div class="modal-steps"><h3>Nội dung bảo trì:</h3><ul><li>B1: Kiểm tra độ kín vỏ kho.</li><li>B2: Vệ sinh dàn lạnh/nóng.</li><li>B3: Kiểm tra máy nén.</li><li>B4: Kiểm tra gas, dầu lạnh.</li><li>B5: Vận hành thử.</li></ul></div></div></div></div>
+
+<script>
+window.dataLayer = window.dataLayer || [];
+
+// 1. THEO DÕI BẤM GỌI / ZALO / CHỈ ĐƯỜNG (gửi sự kiện cho GTM)
+document.addEventListener("click", function (e) {
+  var a = e.target.closest("a");
+  if (!a) return;
+  var h = a.getAttribute("href") || "";
+  if (h.indexOf("tel:") === 0) dataLayer.push({ event: "click_call" });
+  else if (h.indexOf("zalo.me") > -1) dataLayer.push({ event: "click_zalo" });
+  else if (h.indexOf("google.com/maps") > -1) dataLayer.push({ event: "click_directions" });
+});
+
+// 2. GỬI FORM
+var form = document.getElementById("my-form");
+form.addEventListener("submit", function (event) {
+  event.preventDefault();
+  var status = document.getElementById("my-form-status");
+  var btn = form.querySelector(".submit-btn");
+  var data = new FormData(form);
+  if (data.get("website")) return; // bẫy spam
+  data.delete("website");
+  var p = new URLSearchParams(location.search);
+  data.append("nguon", p.get("gclid") ? "Google Ads" : (p.get("utm_source") || document.referrer || "Truc tiep"));
+  data.append("trang", location.href);
+  btn.disabled = true; btn.textContent = "ĐANG GỬI...";
+  fetch(form.action, { method: "POST", body: data, headers: { Accept: "application/json" } })
+    .then(function (r) {
+      if (!r.ok) throw new Error("fail");
+      status.textContent = "✅ Cảm ơn bạn! Thanh Tâm Hiếu sẽ gọi lại sớm nhất.";
+      status.style.cssText = "color:green;font-weight:bold;margin-top:10px";
+      dataLayer.push({ event: "form_submit_success", dich_vu: data.get("dich_vu") });
+      form.reset();
+    })
+    .catch(function () { status.textContent = "Lỗi mạng, vui lòng gọi Hotline 0364.574.555!"; status.style.color = "red"; })
+    .finally(function () { btn.disabled = false; btn.textContent = "GỬI YÊU CẦU NGAY"; });
+});
+
+// 3. MENU MOBILE
+function toggleMenu() {
+  document.getElementById("navLinks").classList.toggle("active");
+}
+
+// 4. MODAL QUY TRÌNH
+function openModal(id) {
+  document.getElementById(id).style.display = "block";
+}
+function closeModal(id) {
+  document.getElementById(id).style.display = "none";
+}
+window.addEventListener("click", function (e) {
+  if (e.target.classList.contains("modal")) {
+    e.target.style.display = "none";
+  }
+});
+
+// 5. FAQ ĐÓNG/MỞ
+function toggleFAQ(el) {
+  el.classList.toggle("active");
+}
+</script>
+<script>
+
+var errorCodes = {
+  daikin: [
+    ["U4", "Lỗi đường truyền tín hiệu giữa dàn nóng và dàn lạnh", "Kiểm tra dây tín hiệu, bo mạch dàn nóng/lạnh"],
+    ["A1", "Lỗi bo mạch dàn lạnh", "Kiểm tra nguồn cấp hoặc thay/sửa bo dàn lạnh"],
+    ["E5", "Quá tải máy nén / kẹt block", "Kiểm tra tụ, lượng gas và dòng chạy máy nén"],
+    ["F3", "Nhiệt độ ống đẩy dàn nóng quá cao", "Kiểm tra thiếu gas hoặc nghẹt van tiết lưu"]
+  ],
+  panasonic: [
+    ["H11", "Lỗi giao tiếp giữa dàn lạnh và dàn nóng", "Kiểm tra dây kết nối và bo mạch"],
+    ["F91", "Chu trình làm lạnh bất thường / thiếu gas", "Kiểm tra rò rỉ gas và nạp lại đúng định mức"],
+    ["H16", "Dòng điện dàn nóng quá thấp / lỗi máy nén", "Kiểm tra block và bo công suất"]
+  ],
+  toshiba: [
+    ["04", "Mất kết nối tín hiệu dàn nóng - dàn lạnh", "Kiểm tra dây tín hiệu và nguồn dàn nóng"],
+    ["0C", "Lỗi cảm biến nhiệt độ phòng", "Đo điện trở cảm biến (sensor) và thay thế"],
+    ["1F", "Quá tải máy nén", "Kiểm tra giải nhiệt dàn nóng và áp suất gas"]
+  ],
+  lg: [
+    ["CH05", "Lỗi giao tiếp giữa dàn nóng và dàn lạnh", "Kiểm tra dây tín hiệu 2 đầu"],
+    ["CH10", "Lỗi quạt dàn lạnh không chạy hoặc chạy yếu", "Kiểm tra mô tơ quạt và tụ quạt"],
+    ["CH38", "Thiếu gas hoặc rò rỉ môi chất lạnh", "Tìm điểm xì, hàn lại và nạp gas mới"]
+  ]
+};
+function showBrand(brand, btn) {
+  document.querySelectorAll('.tab-btn').forEach(function(b) { b.classList.remove('active'); });
+  if (btn) btn.classList.add('active');
+  var rows = errorCodes[brand] || [];
+  document.getElementById('errorBody').innerHTML = rows.map(function(r) {
+    return '<tr><td><strong>' + r[0] + '</strong></td><td>' + r[1] + '</td><td>' + r[2] + '</td></tr>';
+  }).join('');
+}
+showBrand('daikin', document.querySelector('.tab-btn'));
+
+</script>
 </body>
 </html>
