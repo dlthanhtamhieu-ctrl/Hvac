@@ -119,15 +119,14 @@ footer { background:#222; color:#fff; padding:50px 20px; border-top:5px solid va
 .footer-col ul li { margin-bottom:10px; }
 .footer-col a:hover { color:var(--secondary); }
 
-.phone-ring-wrap { position:fixed; bottom:85px; left:20px; z-index:9999; }
-.zalo-ring-wrap { position:fixed; bottom:20px; left:20px; z-index:9999; }
-.circle-fill { width:60px; height:60px; border-radius:100%; background-color:var(--danger); opacity:0.3; position:absolute; animation:circle-anim 1.2s infinite ease-in-out; }
+.floating-contact { position:fixed; bottom:24px; left:20px; z-index:9999; display:flex; flex-direction:column; gap:22px; }
+.ring-btn-wrap { position:relative; width:48px; height:48px; display:flex; align-items:center; justify-content:center; }
+.circle-fill { width:48px; height:48px; border-radius:50%; background-color:var(--danger); opacity:0.35; position:absolute; top:0; left:0; pointer-events:none; animation:circle-anim 1.4s infinite ease-in-out; }
 .zalo-circle-fill { background-color:#0068ff; }
-.circle-img { width:45px; height:45px; border-radius:100%; background-color:var(--danger); display:flex; align-items:center; justify-content:center; color:white; font-size:22px; position:relative; animation:img-anim 1s infinite ease-in-out; }
-.zalo-img { background-color:#0068ff; animation:none; }
-.zalo-img img { width:25px; }
-@keyframes circle-anim { 0%{transform:scale(1);} 50%{transform:scale(1.5);opacity:0;} 100%{transform:scale(1);opacity:0;} }
-@keyframes img-anim { 0%{transform:rotate(0);} 10%{transform:rotate(-25deg);} 20%{transform:rotate(25deg);} 30%{transform:rotate(-25deg);} 40%{transform:rotate(25deg);} 50%{transform:rotate(0);} }
+.circle-img { width:48px; height:48px; border-radius:50%; background-color:var(--danger); display:flex; align-items:center; justify-content:center; color:#fff; font-size:20px; position:relative; z-index:2; box-shadow:0 4px 12px rgba(0,0,0,0.2); animation:img-anim 1.2s infinite ease-in-out; }
+.zalo-img { background-color:#0068ff; animation:none; font-weight:800; font-size:13px; letter-spacing:0.3px; }
+@keyframes circle-anim { 0%{transform:scale(1);opacity:0.4;} 100%{transform:scale(1.65);opacity:0;} }
+@keyframes img-anim { 0%,50%,100%{transform:rotate(0);} 10%,30%{transform:rotate(-18deg);} 20%,40%{transform:rotate(18deg);} }
 
 .partner-wrap { padding:20px 0; background:#fff; border-bottom:1px solid #eee; overflow:hidden; margin-bottom:20px; }
 .partner-title-text { text-align:center; color:#777; font-size:14px; text-transform:uppercase; letter-spacing:2px; font-weight:bold; margin-bottom:20px; }
@@ -154,7 +153,7 @@ footer { background:#222; color:#fff; padding:50px 20px; border-top:5px solid va
   .modal-image-single img { height:200px; }
   .contact-container-grid { grid-template-columns:1fr; }
   .contact-bar-mobile { display:flex; }
-  .phone-ring-wrap, .zalo-ring-wrap { display:none; }
+  .floating-contact { display:none; }
   .hero { padding:60px 20px; }
   .hero h1 { font-size:1.7em; }
   .cta-btn, .cta-call { display:block; margin:15px auto 0; max-width:320px; padding:15px 20px; }
@@ -404,15 +403,19 @@ footer { background:#222; color:#fff; padding:50px 20px; border-top:5px solid va
   <a href="https://www.google.com/maps/dir/?api=1&amp;destination=1423%2F19%2F19%2C%20KP%2035%2C%20Long%20B%C3%ACnh%2C%20Bi%C3%AAn%20H%C3%B2a%2C%20%C4%90%E1%BB%93ng%20Nai" class="contact-item" style="color:var(--danger);"><i class="fas fa-map-marker-alt"></i> <span>Chỉ Đường</span></a>
 </div>
 
-<div class="phone-ring-wrap">
-  <div class="circle-fill"></div>
-  <a href="tel:0364574555" class="circle-img"><i class="fas fa-phone-alt"></i></a>
-</div>
-<div class="zalo-ring-wrap">
-  <div class="circle-fill zalo-circle-fill"></div>
-  <a href="https://zalo.me/0364574555" target="_blank" rel="noopener" class="circle-img zalo-img">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Icon_of_Zalo.svg/1200px-Icon_of_Zalo.svg.png" alt="Zalo">
-  </a>
+<div class="floating-contact">
+  <div class="ring-btn-wrap">
+    <div class="circle-fill"></div>
+    <a href="tel:0364574555" class="circle-img" aria-label="Gọi ngay 0364.574.555">
+      <i class="fas fa-phone-alt"></i>
+    </a>
+  </div>
+  <div class="ring-btn-wrap">
+    <div class="circle-fill zalo-circle-fill"></div>
+    <a href="https://zalo.me/0364574555" target="_blank" rel="noopener" class="circle-img zalo-img" aria-label="Chat Zalo">
+      Zalo
+    </a>
+  </div>
 </div>
 
 <div id="vrfModal" class="modal"><div class="modal-content"><span class="close-modal" onclick="closeModal('vrfModal')">×</span><h2 style="color:var(--primary);text-align:center;">QUY TRÌNH BẢO DƯỠNG VRF</h2><div class="modal-body"><div class="modal-images"><img src="vrf-dan-nong.jpg" alt="Dàn nóng" loading="lazy"><img src="vrf-dan-lanh.jpg" alt="Dàn lạnh" loading="lazy"></div><div class="modal-steps"><h3>5 Bước thực hiện:</h3><ul><li>B1: Kiểm tra thông số vận hành.</li><li>B2: Vệ sinh Dàn Lạnh (Che chắn kỹ).</li><li>B3: Vệ sinh Dàn Nóng.</li><li>B4: Thông tắc nước ngưng.</li><li>B5: Chạy thử máy.</li></ul></div></div></div></div>
@@ -460,15 +463,27 @@ form.addEventListener("submit", function (event) {
 });
 
 // 3. MENU MOBILE
-function toggleMenu() { document.getElementById("navLinks").classList.toggle("active"); }
+function toggleMenu() {
+  document.getElementById("navLinks").classList.toggle("active");
+}
 
-// 4. POPUP
-function openModal(id) { document.getElementById(id).style.display = "block"; }
-function closeModal(id) { document.getElementById(id).style.display = "none"; }
-window.onclick = function (e) { if (e.target.classList.contains("modal")) e.target.style.display = "none"; };
+// 4. MODAL QUY TRÌNH
+function openModal(id) {
+  document.getElementById(id).style.display = "block";
+}
+function closeModal(id) {
+  document.getElementById(id).style.display = "none";
+}
+window.addEventListener("click", function (e) {
+  if (e.target.classList.contains("modal")) {
+    e.target.style.display = "none";
+  }
+});
 
-// 5. FAQ
-function toggleFAQ(element) { element.classList.toggle("active"); }
+// 5. FAQ ĐÓNG/MỞ
+function toggleFAQ(el) {
+  el.classList.toggle("active");
+}
 </script>
 </body>
 </html>
