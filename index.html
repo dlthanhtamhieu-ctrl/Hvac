@@ -125,6 +125,10 @@ footer { background:#222; color:#fff; padding:50px 20px; border-top:5px solid va
 .zalo-circle-fill { background-color:#0068ff; }
 .circle-img { width:48px; height:48px; border-radius:50%; background-color:var(--danger); display:flex; align-items:center; justify-content:center; color:#fff; font-size:20px; position:relative; z-index:2; box-shadow:0 4px 12px rgba(0,0,0,0.2); animation:img-anim 1.2s infinite ease-in-out; }
 .zalo-img { background-color:#0068ff; animation:none; font-weight:800; font-size:13px; letter-spacing:0.3px; }
+.fb-circle-fill { background-color:#1877f2; }
+.fb-img { background-color:#1877f2; animation:none; font-size:20px; }
+.fb-plugin-wrap { max-width:500px; margin:auto; background:#fff; border-radius:10px; box-shadow:0 5px 15px rgba(0,0,0,0.08); padding:15px; text-align:center; }
+.fb-plugin-wrap iframe { width:100%; max-width:500px; height:420px; border:none; overflow:hidden; }
 @keyframes circle-anim { 0%{transform:scale(1);opacity:0.4;} 100%{transform:scale(1.65);opacity:0;} }
 @keyframes img-anim { 0%,50%,100%{transform:rotate(0);} 10%,30%{transform:rotate(-18deg);} 20%,40%{transform:rotate(18deg);} }
 
@@ -350,6 +354,21 @@ footer { background:#222; color:#fff; padding:50px 20px; border-top:5px solid va
   </div>
 </section>
 
+<section class="section" id="fanpage" style="background:#fff;">
+  <div class="section-title">
+    <h2>KẾT NỐI FANPAGE FACEBOOK</h2>
+    <p>Cập nhật hình ảnh thi công và ưu đãi mới nhất từ Thanh Tâm Hiếu</p>
+  </div>
+  <div class="fb-plugin-wrap">
+    <iframe src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2FDLThanhTamHieu&amp;tabs=timeline&amp;width=500&amp;height=420&amp;small_header=false&amp;adapt_container_width=true&amp;hide_cover=false&amp;show_facepile=true" title="Fanpage Điện Lạnh Thanh Tâm Hiếu" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" loading="lazy"></iframe>
+    <p style="margin-top:12px;font-size:14px;">
+      <a href="https://www.facebook.com/DLThanhTamHieu" target="_blank" rel="noopener" style="color:#1877f2;font-weight:bold;">
+        <i class="fab fa-facebook"></i> Mở trang Facebook Điện Lạnh Thanh Tâm Hiếu
+      </a>
+    </p>
+  </div>
+</section>
+
 <section class="section contact-section" id="lien-he">
   <div class="section-title"><h2>ĐẶT LỊCH KHẢO SÁT & SỬA CHỮA</h2><p>Để lại thông tin, chúng tôi sẽ gọi lại tư vấn miễn phí sớm nhất có thể!</p></div>
   <div class="contact-container-grid">
@@ -387,6 +406,7 @@ footer { background:#222; color:#fff; padding:50px 20px; border-top:5px solid va
       <li><i class="fas fa-map-marker-alt"></i> 1423/19/19, KP 35, P. Long Bình, Đồng Nai</li>
       <li><i class="fas fa-phone-alt"></i> 0364.574.555</li>
       <li><i class="fas fa-envelope"></i> DLthanhtamhieu@gmail.com</li>
+      <li><i class="fab fa-facebook"></i> <a href="https://www.facebook.com/DLThanhTamHieu" target="_blank" rel="noopener">Facebook: Điện Lạnh Thanh Tâm Hiếu</a></li>
     </ul></div>
     <div class="footer-col"><h3>ĐƯỜNG DẪN</h3><ul>
       <li><a href="dandung.html">Dịch vụ Dân dụng</a></li>
@@ -400,6 +420,7 @@ footer { background:#222; color:#fff; padding:50px 20px; border-top:5px solid va
 <div class="contact-bar-mobile">
   <a href="tel:0364574555" class="contact-item" style="color:var(--success);"><i class="fas fa-phone-alt"></i> <span>Gọi Ngay</span></a>
   <a href="https://zalo.me/0364574555" class="contact-item" style="color:var(--primary);"><i class="fas fa-comment-dots"></i> <span>Chat Zalo</span></a>
+  <a href="https://www.facebook.com/DLThanhTamHieu" target="_blank" rel="noopener" class="contact-item" style="color:#1877f2;"><i class="fab fa-facebook-f"></i> <span>Facebook</span></a>
   <a href="https://www.google.com/maps/dir/?api=1&amp;destination=1423%2F19%2F19%2C%20KP%2035%2C%20Long%20B%C3%ACnh%2C%20Bi%C3%AAn%20H%C3%B2a%2C%20%C4%90%E1%BB%93ng%20Nai" class="contact-item" style="color:var(--danger);"><i class="fas fa-map-marker-alt"></i> <span>Chỉ Đường</span></a>
 </div>
 
@@ -414,6 +435,12 @@ footer { background:#222; color:#fff; padding:50px 20px; border-top:5px solid va
     <div class="circle-fill zalo-circle-fill"></div>
     <a href="https://zalo.me/0364574555" target="_blank" rel="noopener" class="circle-img zalo-img" aria-label="Chat Zalo">
       Zalo
+    </a>
+  </div>
+  <div class="ring-btn-wrap">
+    <div class="circle-fill fb-circle-fill"></div>
+    <a href="https://www.facebook.com/DLThanhTamHieu" target="_blank" rel="noopener" class="circle-img fb-img" aria-label="Fanpage Facebook">
+      <i class="fab fa-facebook-f"></i>
     </a>
   </div>
 </div>
